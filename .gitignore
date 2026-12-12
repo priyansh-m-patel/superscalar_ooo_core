@@ -1,5 +1,6 @@
 # Local design notes — keep on this machine, do not commit or sync
 design_notes/
 /build/verify/
+/xelab.pb
 /docs/OOO_tables.xlsx
 /docs/Superscalar_OOO_RISCV_Core_Showcase.pdf

@@ -1,4 +1,4 @@
-# OOO_Engine
+# Superscalar Out-of-Order RISC-V Core
 
 ## Overview
 

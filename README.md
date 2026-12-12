@@ -130,7 +130,6 @@ See the [architecture guide](docs/architecture.md) for pipeline timing, rename a
 - MIT OpenCourseWare. [6.004 Computation Structures](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/).
 - R. M. Tomasulo (1967). [An Efficient Algorithm for Exploiting Multiple Arithmetic Units](https://doi.org/10.1147/rd.111.0025).
 - J. E. Smith and G. S. Sohi (1995). [The Microarchitecture of Superscalar Processors](https://doi.org/10.1109/5.476078).
-- Onur Mutlu, ETH Zürich. [Digital Design and Computer Architecture video lectures](https://people.inf.ethz.ch/omutlu/lecture-videos.html).
 - Onur Mutlu, ETH Zürich (Spring 2019). [Design of Digital Circuits](https://www.youtube.com/playlist?list=PL5Q2soXY2Zi8J58xLKBNFQFHRO3GrXxA9).
 - D. W. Anderson, F. J. Sparacio, and R. M. Tomasulo (1967). [The IBM System/360 Model 91: Machine Philosophy and Instruction-Handling](https://doi.org/10.1147/rd.111.0008).
 

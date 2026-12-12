@@ -43,6 +43,28 @@ OOO_Engine is a four-wide, out-of-order RISC-V core written in SystemVerilog. It
 
 Dependencies, execution latency and backpressure can extend the time an instruction spends in the pipeline.
 
+## Repository structure
+
+```text
+rtl/                     SystemVerilog implementation of the core
+├── ooo_top.sv           Top-level module
+└── ooo_defines.sv       Shared constants and packed fields
+tb/                      SystemVerilog testbenches and verification tools
+├── tb_ooo.sv            File-driven testbench for retirement comparison
+├── ooo_checks.svh       Assertions and functional coverage
+├── ref/                 C++ golden ISS, assembler and random program generator
+├── dpi/                 DPI-C interface for lockstep verification
+├── probes/              XSim feature checks
+├── scripts/             Build, regression and trace comparison scripts
+├── tests/
+│   ├── directed/        Assembly programs for directed tests
+│   └── rv32ui/          Adapter and linker script for upstream ISA tests
+└── run.cmd              Windows verification entry point
+docs/                    Architecture guide, block diagram and tables
+```
+
+Verification runs generate executables, traces, logs and waveforms under `build/verify/`.
+
 ## Simulate and verify against the golden ISS
 
 Run these commands from the repository root. The batch runner uses MSYS2 UCRT64 g++ in `C:\msys64` and Vivado 2026.1 in `C:\AMDDesignTools\2026.1\Vivado`. Use `-Vivado <path>` for another installation. The [architecture guide](docs/architecture.md#retirement-trace) describes the retirement trace.

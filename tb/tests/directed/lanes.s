@@ -1,0 +1,30 @@
+# Repeated rd, x0 results, signed high halves and overlapping masks.
+addi x1,x0,-1
+addi x1,x0,127
+addi x1,x0,-128
+addi x1,x0,-2
+addi x0,x1,5
+add x2,x0,x1
+lui x3,0x80000
+auipc x4,0
+mulh x5,x3,x1
+mulhu x6,x3,x1
+mulhsu x7,x3,x1
+mul x8,x3,x1
+sw x1,0(x0)
+sb x2,0(x0)
+sb x3,1(x0)
+sb x4,2(x0)
+sb x5,3(x0)
+lb x9,0(x0)
+lbu x10,1(x0)
+lb x11,2(x0)
+lbu x12,3(x0)
+sh x1,0(x0)
+sh x3,2(x0)
+lh x13,0(x0)
+lhu x14,2(x0)
+lw x15,0(x0)
+fence
+sw x15,4(x0)
+lw x0,1(x0)

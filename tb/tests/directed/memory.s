@@ -1,0 +1,13 @@
+addi x1,x0,-1
+sw x1,0(x0)
+addi x2,x0,125
+sb x2,1(x0)
+lh x3,0(x0)
+lbu x4,3(x0)
+sh x2,2(x0)
+lw x5,0(x0)
+lb x0,0(x0)
+mulhu x6,x1,x1
+mulhsu x7,x1,x6
+sw x7,4(x0)
+lw x0,1(x0)

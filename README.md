@@ -120,6 +120,7 @@ See the [architecture guide](docs/architecture.md) for pipeline timing, rename a
 
 ## Future work
 
+- Physical Register File (PRF)
 - Branch prediction
 - RTL-to-GDS flow
 - Tapeout
